@@ -1,2 +1,5 @@
-# emys-guide-demo
-Design proposal for Emy's Guide (not the official site)
+# Emy's Guide، تصميم مقترح
+
+نموذج تصميم للعرض على صاحبة الموقع، وليس الموقع الرسمي. الموقع الرسمي: https://emyguide.blogspot.com
+
+المقالات تفتح على المدونة الأصلية. الشعار والعناوين ملك Emy's Guide.
